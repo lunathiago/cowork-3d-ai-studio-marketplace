@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cowork-3d-ai-studio-marketplace",
+  "description": "Local marketplace wrapping the 3D AI Studio API skill from t4ai-workshops/3d-ai-studio-api-skill.",
+  "owner": {
+    "name": "Local",
+    "email": "local@local"
+  },
+  "plugins": [
+    {
+      "name": "3d-ai-studio-api",
+      "description": "Interact with 3D AI Studio API from agents. Job creation, status polling, and result retrieval.",
+      "category": "productivity",
+      "source": "./plugins/3d-ai-studio-api",
+      "author": {
+        "name": "t4ai-workshops",
+        "email": "local@local"
+      }
+    }
+  ]
+}

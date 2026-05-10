@@ -1,0 +1,8 @@
+{
+  "name": "3d-ai-studio-api",
+  "description": "Interact with 3D AI Studio API from agents. Use when starting 3D generation jobs, polling job status, or fetching results.",
+  "author": {
+    "name": "t4ai-workshops",
+    "email": "local@local"
+  }
+}
